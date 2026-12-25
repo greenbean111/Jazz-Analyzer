@@ -1,0 +1,33 @@
+{
+  "artist_id": "02_dexter_gordon",
+  "artist_name": "Dexter Gordon",
+  "nickname": "Long Tall Dexter",
+  "instrument": "Bb Tenor Saxophone",
+  "transposition_semitones_to_concert": -2,
+  "concert_midi_range": [44, 80],
+  "sweet_spot_midi_range": [48, 75],
+  "style_era": "Hard Bop / Tenor Swing",
+  "swing_profile": {
+    "target_bur": 1.72,
+    "beat_lag_ms": 28.0,
+    "upbeat_velocity_boost": 10,
+    "staccato_factor": 0.96
+  },
+  "phrasing_priors": {
+    "target_rest_ratio": 0.22,
+    "mean_phrase_bars": 2.1,
+    "enclosure_weight": 1.15,
+    "motivic_repeat_weight": 1.20
+  },
+  "tier_weights": {
+    "tier1_weimar": 1.0,
+    "tier1_loria_xml": 1.0,
+    "tier2_verified_pdf": 0.30
+  },
+  "signature_progressions": [
+    "Cheese Cake",
+    "Blue Bossa",
+    "Second Balcony Jump",
+    "Fried Bananas"
+  ]
+}

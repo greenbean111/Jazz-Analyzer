@@ -1,0 +1,34 @@
+{
+  "artist_id": "01_charlie_parker",
+  "artist_name": "Charlie Parker",
+  "nickname": "Bird",
+  "instrument": "Eb Alto Saxophone",
+  "transposition_semitones_to_concert": -9,
+  "concert_midi_range": [49, 84],
+  "sweet_spot_midi_range": [55, 79],
+  "style_era": "Bebop",
+  "swing_profile": {
+    "target_bur": 1.283,
+    "fast_bebop_bur": 1.222,
+    "beat_lag_ms": 18.15,
+    "upbeat_velocity_boost": 8,
+    "staccato_factor": 0.92
+  },
+  "phrasing_priors": {
+    "target_rest_ratio": 0.215,
+    "mean_phrase_bars": 3.2,
+    "enclosure_weight": 1.35,
+    "motivic_repeat_weight": 1.0
+  },
+  "tier_weights": {
+    "tier1_weimar": 1.0,
+    "tier1_loria_xml": 1.0,
+    "tier2_verified_pdf": 0.25
+  },
+  "signature_progressions": [
+    "Confirmation",
+    "Blues for Alice",
+    "Ornithology",
+    "Ko-Ko"
+  ]
+}

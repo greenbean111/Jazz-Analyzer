@@ -1,0 +1,218 @@
+{
+  "01_charlie_parker": {
+    "1A_markov_note": {
+      "hc_strong_pct": 86.94,
+      "gt_cadence_pct": 51.2,
+      "kl_interval": 0.0688,
+      "kl_rhythm_rest": 0.2476,
+      "rest_duty_err_pct": 10.74,
+      "voice_leading_smooth_pct": 72.58,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 75.11
+    },
+    "1B_markov_cell": {
+      "hc_strong_pct": 84.49,
+      "gt_cadence_pct": 49.83,
+      "kl_interval": 0.0524,
+      "kl_rhythm_rest": 0.2119,
+      "rest_duty_err_pct": 1.02,
+      "voice_leading_smooth_pct": 74.19,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 77.95
+    },
+    "1C_markov_phrase": {
+      "hc_strong_pct": 73.49,
+      "gt_cadence_pct": 36.07,
+      "kl_interval": 0.037,
+      "kl_rhythm_rest": 0.0239,
+      "rest_duty_err_pct": 0.05,
+      "voice_leading_smooth_pct": 65.32,
+      "originality_pct": 93.75,
+      "composite_fidelity_score": 74.21
+    },
+    "1D_markov_hierarchical": {
+      "hc_strong_pct": 73.49,
+      "gt_cadence_pct": 36.07,
+      "kl_interval": 0.037,
+      "kl_rhythm_rest": 0.0239,
+      "rest_duty_err_pct": 0.05,
+      "voice_leading_smooth_pct": 80.65,
+      "originality_pct": 93.75,
+      "composite_fidelity_score": 76.97
+    },
+    "2A_llm_cell": {
+      "hc_strong_pct": 84.11,
+      "gt_cadence_pct": 53.0,
+      "kl_interval": 0.2179,
+      "kl_rhythm_rest": 0.3381,
+      "rest_duty_err_pct": 1.75,
+      "voice_leading_smooth_pct": 88.71,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 75.35
+    },
+    "2B_llm_phrase": {
+      "hc_strong_pct": 80.74,
+      "gt_cadence_pct": 43.35,
+      "kl_interval": 0.0386,
+      "kl_rhythm_rest": 0.0815,
+      "rest_duty_err_pct": 3.61,
+      "voice_leading_smooth_pct": 78.23,
+      "originality_pct": 93.75,
+      "composite_fidelity_score": 77.75
+    },
+    "3_neuro_symbolic_hybrid": {
+      "hc_strong_pct": 88.95,
+      "gt_cadence_pct": 51.61,
+      "kl_interval": 0.0775,
+      "kl_rhythm_rest": 0.0883,
+      "rest_duty_err_pct": 0.66,
+      "voice_leading_smooth_pct": 90.32,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 83.7
+    }
+  },
+  "02_dexter_gordon": {
+    "1A_markov_note": {
+      "hc_strong_pct": 84.45,
+      "gt_cadence_pct": 44.41,
+      "kl_interval": 0.0761,
+      "kl_rhythm_rest": 0.3114,
+      "rest_duty_err_pct": 12.68,
+      "voice_leading_smooth_pct": 79.03,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 72.81
+    },
+    "1B_markov_cell": {
+      "hc_strong_pct": 88.84,
+      "gt_cadence_pct": 35.84,
+      "kl_interval": 0.1092,
+      "kl_rhythm_rest": 0.1607,
+      "rest_duty_err_pct": 1.75,
+      "voice_leading_smooth_pct": 75.81,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 76.15
+    },
+    "1C_markov_phrase": {
+      "hc_strong_pct": 84.23,
+      "gt_cadence_pct": 43.81,
+      "kl_interval": 0.0887,
+      "kl_rhythm_rest": 0.0443,
+      "rest_duty_err_pct": 1.03,
+      "voice_leading_smooth_pct": 74.19,
+      "originality_pct": 81.25,
+      "composite_fidelity_score": 77.1
+    },
+    "1D_markov_hierarchical": {
+      "hc_strong_pct": 84.23,
+      "gt_cadence_pct": 43.81,
+      "kl_interval": 0.0887,
+      "kl_rhythm_rest": 0.0443,
+      "rest_duty_err_pct": 1.03,
+      "voice_leading_smooth_pct": 90.32,
+      "originality_pct": 81.25,
+      "composite_fidelity_score": 80.0
+    },
+    "2A_llm_cell": {
+      "hc_strong_pct": 89.16,
+      "gt_cadence_pct": 36.02,
+      "kl_interval": 0.3302,
+      "kl_rhythm_rest": 0.7012,
+      "rest_duty_err_pct": 1.28,
+      "voice_leading_smooth_pct": 90.32,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 66.7
+    },
+    "2B_llm_phrase": {
+      "hc_strong_pct": 75.77,
+      "gt_cadence_pct": 38.43,
+      "kl_interval": 0.0769,
+      "kl_rhythm_rest": 0.1481,
+      "rest_duty_err_pct": 1.48,
+      "voice_leading_smooth_pct": 88.71,
+      "originality_pct": 84.38,
+      "composite_fidelity_score": 75.51
+    },
+    "3_neuro_symbolic_hybrid": {
+      "hc_strong_pct": 89.44,
+      "gt_cadence_pct": 44.77,
+      "kl_interval": 0.0692,
+      "kl_rhythm_rest": 0.15,
+      "rest_duty_err_pct": 0.35,
+      "voice_leading_smooth_pct": 93.55,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 82.48
+    }
+  },
+  "03_sonny_rollins": {
+    "1A_markov_note": {
+      "hc_strong_pct": 84.72,
+      "gt_cadence_pct": 48.84,
+      "kl_interval": 0.0705,
+      "kl_rhythm_rest": 0.2754,
+      "rest_duty_err_pct": 19.53,
+      "voice_leading_smooth_pct": 77.42,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 72.3
+    },
+    "1B_markov_cell": {
+      "hc_strong_pct": 83.09,
+      "gt_cadence_pct": 55.8,
+      "kl_interval": 0.0711,
+      "kl_rhythm_rest": 0.1546,
+      "rest_duty_err_pct": 3.81,
+      "voice_leading_smooth_pct": 85.48,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 80.49
+    },
+    "1C_markov_phrase": {
+      "hc_strong_pct": 66.5,
+      "gt_cadence_pct": 33.08,
+      "kl_interval": 0.1523,
+      "kl_rhythm_rest": 0.1814,
+      "rest_duty_err_pct": 6.06,
+      "voice_leading_smooth_pct": 80.65,
+      "originality_pct": 93.75,
+      "composite_fidelity_score": 68.31
+    },
+    "1D_markov_hierarchical": {
+      "hc_strong_pct": 66.5,
+      "gt_cadence_pct": 33.08,
+      "kl_interval": 0.1523,
+      "kl_rhythm_rest": 0.1814,
+      "rest_duty_err_pct": 6.06,
+      "voice_leading_smooth_pct": 85.48,
+      "originality_pct": 93.75,
+      "composite_fidelity_score": 69.18
+    },
+    "2A_llm_cell": {
+      "hc_strong_pct": 67.37,
+      "gt_cadence_pct": 44.21,
+      "kl_interval": 0.5419,
+      "kl_rhythm_rest": 0.323,
+      "rest_duty_err_pct": 3.22,
+      "voice_leading_smooth_pct": 95.16,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 63.79
+    },
+    "2B_llm_phrase": {
+      "hc_strong_pct": 81.21,
+      "gt_cadence_pct": 40.08,
+      "kl_interval": 0.0641,
+      "kl_rhythm_rest": 0.0352,
+      "rest_duty_err_pct": 2.97,
+      "voice_leading_smooth_pct": 77.42,
+      "originality_pct": 84.38,
+      "composite_fidelity_score": 76.71
+    },
+    "3_neuro_symbolic_hybrid": {
+      "hc_strong_pct": 79.59,
+      "gt_cadence_pct": 39.05,
+      "kl_interval": 0.1575,
+      "kl_rhythm_rest": 0.0379,
+      "rest_duty_err_pct": 1.21,
+      "voice_leading_smooth_pct": 93.55,
+      "originality_pct": 100.0,
+      "composite_fidelity_score": 78.68
+    }
+  }
+}

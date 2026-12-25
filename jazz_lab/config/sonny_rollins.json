@@ -1,0 +1,33 @@
+{
+  "artist_id": "03_sonny_rollins",
+  "artist_name": "Sonny Rollins",
+  "nickname": "Newk",
+  "instrument": "Bb Tenor Saxophone",
+  "transposition_semitones_to_concert": -2,
+  "concert_midi_range": [44, 81],
+  "sweet_spot_midi_range": [48, 76],
+  "style_era": "Hard Bop / Thematic Improvisation",
+  "swing_profile": {
+    "target_bur": 1.58,
+    "beat_lag_ms": 14.0,
+    "upbeat_velocity_boost": 11,
+    "staccato_factor": 0.84
+  },
+  "phrasing_priors": {
+    "target_rest_ratio": 0.26,
+    "mean_phrase_bars": 1.9,
+    "enclosure_weight": 1.20,
+    "motivic_repeat_weight": 1.45
+  },
+  "tier_weights": {
+    "tier1_weimar": 1.0,
+    "tier1_loria_xml": 1.0,
+    "tier2_verified_pdf": 0.30
+  },
+  "signature_progressions": [
+    "St. Thomas",
+    "Blue 7",
+    "Airegin",
+    "Oleo"
+  ]
+}
