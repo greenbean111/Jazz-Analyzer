@@ -1,0 +1,21 @@
+# Python & local caches
+__pycache__/
+*.py[cod]
+*.pyo
+.mplcache/
+.pytest_cache/
+.venv/
+venv/
+
+# Raw bulk download caches & large copyrighted sheet-music PDFs (>50 MB)
+jazz_corpus/_downloads_cache/
+jazz_corpus/*/raw_sheet_pdfs/
+*.pdf.tmp
+366939507.pdf
+742956372-Sonny-Rollins-Omnibook-in-Bb-Hal-Leonard.pdf
+jazz_corpus/00_canonical_chords/irealpro_jazz_standards/*.zip
+jazz_corpus/00_canonical_chords/realbook_leadsheets/*.zip
+
+# Avoid pushing duplicate root-level WAV copies (canonical copies live inside Blues_For_Alice/)
+jazz_lab/outputs/01_charlie_parker/blues_for_alice__1_NEW_BLUEPRINT_PURE_LEARNED.wav
+jazz_lab/outputs/01_charlie_parker/blues_for_alice__2_NEW_HYBRID_VERBATIM_ANCHORS.wav

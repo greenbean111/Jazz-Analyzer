@@ -1,0 +1,54 @@
+{
+  "name": "@music-i18n/ireal-musicxml",
+  "version": "2.1.1",
+  "description": "iReal Pro to MusicXML converter.",
+  "author": "Karim Ratib <karim.ratib@gmail.com> (https://github.com/infojunkie)",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/infojunkie/ireal-musicxml"
+  },
+  "homepage": "https://github.com/infojunkie/ireal-musicxml",
+  "type": "module",
+  "types": "./build/ireal-musicxml.d.ts",
+  "files": [
+    "LICENSE.txt",
+    "build/*",
+    "src/*"
+  ],
+  "bin": {
+    "ireal-musicxml": "./src/cli/cli.js"
+  },
+  "exports": {
+    "import": "./build/ireal-musicxml.mjs",
+    "require": "./build/ireal-musicxml.cjs"
+  },
+  "scripts": {
+    "build": "npm run build:esm && npm run build:cjs && npm run build:d.ts",
+    "build:d.ts": "cp src/types/* build/",
+    "build:esm": "esbuild src/lib/index.js --bundle --format=esm --minify --sourcemap --outfile=build/ireal-musicxml.mjs",
+    "build:cjs": "esbuild src/lib/index.js --bundle --platform=node --packages=external --minify --sourcemap --outfile=build/ireal-musicxml.cjs",
+    "test": "npm run build && npm run test:lint && npm run test:spec && npm run test:ts",
+    "test:spec": "node --test --test-name-pattern=\"${TEST:-.*}\"",
+    "test:ts": "node --test --loader=ts-node/esm --require ts-node/register test/*.spec.ts",
+    "test:lint": "eslint src --fix"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.7",
+    "@xmldom/xmldom": "^0.8.0",
+    "esbuild": "0.24.0",
+    "eslint": "^9.13.0",
+    "resolve": "^1.22.8",
+    "sanitize-filename": "^1.6.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5",
+    "validate-with-xmllint": "^1.2.0",
+    "xpath.js": "^1.1.0"
+  },
+  "dependencies": {
+    "chord-symbol": "^3.0.0",
+    "fast-diff": "^1.2.0",
+    "jstoxml": "^2.0.6",
+    "promise": "^8.1.0"
+  }
+}

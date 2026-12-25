@@ -1,0 +1,5488 @@
+{
+  "solo_id": "weimar_057_how_deep_is_the_ocean",
+  "source_file": "weimar_057_how_deep_is_the_ocean.musicxml",
+  "source_tier": "Weimar_Jazz_Database_Gold",
+  "total_measures": 34,
+  "verified_measures": 34,
+  "skipped_uncertain_measures": 0,
+  "detected_transposition_shift": 0,
+  "harmonic_concordance_score": 0.92,
+  "measures": [
+    {
+      "measure_number": "0",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "NC"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 4.0,
+          "chord_active": "NC"
+        }
+      ]
+    },
+    {
+      "measure_number": "1",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "NC",
+        "C-7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 2.1667,
+          "chord_active": "NC"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 2.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 2.7029478458049887
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.25,
+          "dur_beats": 0.1667,
+          "chord_active": "NC"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 2.817596371882086
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 2.8959637188208616
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 2.978684807256236
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 3.088979591836735
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "NC"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 3.15718820861678
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.75,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 3.259501133786848
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.25,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 3.871927437641723
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "NC",
+          "phrase_id": "1",
+          "onset_sec": 4.071473922902494
+        }
+      ]
+    },
+    {
+      "measure_number": "2",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bo7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "2",
+          "onset_sec": 7.540680272108844
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.25,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "2",
+          "onset_sec": 7.6479591836734695
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.5,
+          "dur_beats": 1.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "2",
+          "onset_sec": 7.88172335600907
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.5833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 9.403356009070295
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 9.499863945578232
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.75,
+          "dur_beats": 0.5833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 9.581133786848072
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.208163265306123
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.33750566893424
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.440272108843537
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.75,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.514104308390023
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.589795918367347
+        }
+      ]
+    },
+    {
+      "measure_number": "3",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb6/Bb"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.0,
+          "dur_beats": 0.8333,
+          "chord_active": "Bo7",
+          "phrase_id": "3",
+          "onset_sec": 10.770408163265307
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.8333,
+          "dur_beats": 0.4167,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 1.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 11.877551020408163
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.5,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 11.97859410430839
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.75,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 12.23469387755102
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.0,
+          "dur_beats": 1.4167,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 12.465306122448979
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.5,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 13.722448979591837
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "4",
+          "onset_sec": 13.94358276643991
+        }
+      ]
+    },
+    {
+      "measure_number": "4",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Am7b5",
+        "D7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.0,
+          "dur_beats": 1.3333,
+          "chord_active": "Am7b5",
+          "phrase_id": "4",
+          "onset_sec": 14.149659863945578
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.9167,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 76,
+          "pitch_concert_midi": 76,
+          "pitch_written_horn_midi": 85,
+          "beat_onset": 2.25,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.136417233560092
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.235102040816326
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.304036281179137
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.75,
+          "dur_beats": 0.25,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.359909297052155
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.0,
+          "dur_beats": 0.25,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.60517006802721
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 3.25,
+          "dur_beats": 0.25,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 16.797460317460317
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.5,
+          "dur_beats": 0.3333,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 17.062244897959182
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "5",
+          "onset_sec": 17.377551020408163
+        }
+      ]
+    },
+    {
+      "measure_number": "5",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G-7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.0,
+          "dur_beats": 0.6667,
+          "chord_active": "G-7",
+          "phrase_id": "5",
+          "onset_sec": 17.573151927437642
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.6667,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 18.581768707482993
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 1.5,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 18.718367346938777
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 1.75,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 18.90204081632653
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.0,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 19.08877551020408
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.25,
+          "dur_beats": 0.3333,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 19.346938775510203
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 19.62142857142857
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 19.844897959183672
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.25,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 20.107142857142858
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.5,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 20.33469387755102
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "6",
+          "onset_sec": 20.564172335600908
+        }
+      ]
+    },
+    {
+      "measure_number": "6",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Am7b5",
+        "D79b"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Am7b5",
+          "phrase_id": "6",
+          "onset_sec": 20.80204081632653
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Am7b5"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.25,
+          "dur_beats": 0.25,
+          "chord_active": "Am7b5",
+          "phrase_id": "6",
+          "onset_sec": 20.901020408163266
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.5,
+          "dur_beats": 1.0833,
+          "chord_active": "Am7b5",
+          "phrase_id": "6",
+          "onset_sec": 21.141768707482992
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.75,
+          "chord_active": "D79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 22.73469387755102
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 22.81326530612245
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 22.96331065759637
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.067074829931972
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.134421768707483
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.22222222222222
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.3333,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.377868480725624
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 3.5,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.72063492063492
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.3333,
+          "chord_active": "D79b",
+          "phrase_id": "7",
+          "onset_sec": 23.83238095238095
+        }
+      ]
+    },
+    {
+      "measure_number": "7",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G-7",
+        "Gb7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 0.0,
+          "dur_beats": 0.5833,
+          "chord_active": "G-7",
+          "phrase_id": "7",
+          "onset_sec": 24.338866213151928
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.8333,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "8",
+          "onset_sec": 25.32857142857143
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "8",
+          "onset_sec": 25.474489795918366
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.75,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "8",
+          "onset_sec": 25.668367346938776
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.0833,
+          "dur_beats": 1.3333,
+          "chord_active": "Gb7",
+          "phrase_id": "8",
+          "onset_sec": 25.89387755102041
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.25,
+          "chord_active": "Gb7",
+          "phrase_id": "8",
+          "onset_sec": 27.027551020408165
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Gb7",
+          "phrase_id": "8",
+          "onset_sec": 27.266326530612243
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Gb7",
+          "phrase_id": "8",
+          "onset_sec": 27.483673469387757
+        }
+      ]
+    },
+    {
+      "measure_number": "8",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bb7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 3.5,
+          "chord_active": "Bb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.5,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7",
+          "phrase_id": "9",
+          "onset_sec": 30.435714285714287
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7",
+          "phrase_id": "9",
+          "onset_sec": 30.633673469387755
+        }
+      ]
+    },
+    {
+      "measure_number": "9",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bb-7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 0.0,
+          "dur_beats": 0.25,
+          "chord_active": "Bb-7",
+          "phrase_id": "9",
+          "onset_sec": 30.874489795918368
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.25,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb-7",
+          "phrase_id": "9",
+          "onset_sec": 31.09297052154195
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 0.5,
+          "dur_beats": 2.9167,
+          "chord_active": "Bb-7",
+          "phrase_id": "9",
+          "onset_sec": 31.208163265306123
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 3.5,
+          "dur_beats": 0.3333,
+          "chord_active": "Bb-7",
+          "phrase_id": "9",
+          "onset_sec": 33.7168253968254
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb-7",
+          "phrase_id": "9",
+          "onset_sec": 33.97950113378685
+        }
+      ]
+    },
+    {
+      "measure_number": "10",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.25,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 34.24798185941043
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 34.472199546485264
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 0.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 34.55201814058957
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 34.62312925170068
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.25,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 34.87244897959184
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 1.1667,
+          "dur_beats": 0.8333,
+          "chord_active": "Eb7",
+          "phrase_id": "9",
+          "onset_sec": 35.08673469387755
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0,
+          "dur_beats": 1.4167,
+          "chord_active": "Eb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb7",
+          "phrase_id": "10",
+          "onset_sec": 36.92045351473923
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.25,
+          "chord_active": "Eb7",
+          "phrase_id": "10",
+          "onset_sec": 37.08081632653061
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb7",
+          "phrase_id": "10",
+          "onset_sec": 37.282539682539685
+        }
+      ]
+    },
+    {
+      "measure_number": "11",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb-7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.0,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 37.471927437641725
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.25,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 37.71065759637188
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 0.5,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 37.91963718820862
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.75,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 38.097414965986395
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 1.0,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 38.28027210884354
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 38.53278911564626
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 38.74394557823129
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 1.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 38.98571428571429
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 39.10095238095238
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.25,
+          "dur_beats": 0.3333,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 39.210521541950115
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 39.492063492063494
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 39.75981859410431
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.0,
+          "dur_beats": 0.25,
+          "chord_active": "Eb-7",
+          "phrase_id": "10",
+          "onset_sec": 39.89333333333333
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.25,
+          "dur_beats": 0.5,
+          "chord_active": "Eb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 3.75,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb-7",
+          "phrase_id": "11",
+          "onset_sec": 40.55832199546485
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7"
+        }
+      ]
+    },
+    {
+      "measure_number": "12",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Ab7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb-7",
+          "phrase_id": "11",
+          "onset_sec": 40.71764172335601
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 40.801814058956914
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 0.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 40.871473922902496
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 40.9718820861678
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 0.5,
+          "dur_beats": 0.25,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 41.0881179138322
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.75,
+          "dur_beats": 0.6667,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 41.35918367346939
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 41.95192743764172
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.05714285714286
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.75,
+          "dur_beats": 0.0833,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.16235827664399
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.26249433106576
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Ab7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.42140589569161
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.25,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.53968253968254
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.3333,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 42.768253968253966
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "Ab7",
+          "phrase_id": "11",
+          "onset_sec": 43.119455782312926
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.9167,
+          "chord_active": "Ab7"
+        }
+      ]
+    },
+    {
+      "measure_number": "13",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "B7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.6667,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "B7",
+          "phrase_id": "12",
+          "onset_sec": 44.56852607709751
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.75,
+          "dur_beats": 0.0833,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.8333,
+          "dur_beats": 0.5,
+          "chord_active": "B7",
+          "phrase_id": "12",
+          "onset_sec": 44.66326530612245
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.3333,
+          "chord_active": "B7",
+          "phrase_id": "12",
+          "onset_sec": 45.2
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.25,
+          "chord_active": "B7",
+          "phrase_id": "12",
+          "onset_sec": 45.47959183673469
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.0,
+          "dur_beats": 1.4167,
+          "chord_active": "B7",
+          "phrase_id": "12",
+          "onset_sec": 45.75918367346939
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.5833,
+          "chord_active": "B7"
+        }
+      ]
+    },
+    {
+      "measure_number": "14",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "B7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.4167,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 47.66331065759637
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 47.799727891156465
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.75,
+          "dur_beats": 0.0833,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 0.8333,
+          "dur_beats": 0.25,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 47.98571428571429
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 1.0833,
+          "dur_beats": 1.3333,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 48.18430839002268
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.5,
+          "dur_beats": 0.3333,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 49.31836734693878
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 49.70952380952381
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.0,
+          "dur_beats": 0.0833,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 49.84222222222222
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 49.91455782312925
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 50.013333333333335
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.25,
+          "dur_beats": 0.1667,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 50.10285714285714
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.25,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 50.313265306122446
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "B7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "B7",
+          "phrase_id": "13",
+          "onset_sec": 50.576530612244895
+        }
+      ]
+    },
+    {
+      "measure_number": "15",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bb7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 50.80018140589569
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.5,
+          "dur_beats": 0.9167,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 50.882176870748296
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 51.68775510204082
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.3333,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 51.88979591836735
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.0,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 52.17040816326531
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.25,
+          "dur_beats": 1.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 52.41034013605442
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.36888888888889
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.5,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.500952380952384
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.617777777777775
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.75,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.697596371882085
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.81587301587302
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "13",
+          "onset_sec": 53.893514739229026
+        }
+      ]
+    },
+    {
+      "measure_number": "16",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G79b"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 2.3333,
+          "chord_active": "G79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 55.836009070294786
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 55.96081632653061
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.025396825396825
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.16471655328798
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.26993197278912
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.36789115646258
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.50757369614512
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.25,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.571927437641726
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.69591836734694
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 56.888775510204084
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 57.0174149659864
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 57.12068027210884
+        }
+      ]
+    },
+    {
+      "measure_number": "17",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "C-7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.0,
+          "dur_beats": 0.1667,
+          "chord_active": "G79b",
+          "phrase_id": "14",
+          "onset_sec": 57.20748299319728
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.25,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "14",
+          "onset_sec": 57.32959183673469
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5,
+          "dur_beats": 1.0,
+          "chord_active": "C-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 55,
+          "pitch_concert_midi": 55,
+          "pitch_written_horn_midi": 64,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 58.5075283446712
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 58.585850340136055
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 1.75,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 58.666666666666664
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 58.736326530612246
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.0833,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 58.95401360544218
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.3333,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 59.16009070294785
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 59.4140589569161
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 59.59111111111111
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 59.80807256235828
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 74,
+          "pitch_concert_midi": 74,
+          "pitch_written_horn_midi": 83,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 60.05478458049887
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 60.34575963718821
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 3.75,
+          "dur_beats": 0.1667,
+          "chord_active": "C-7",
+          "phrase_id": "15",
+          "onset_sec": 60.50829931972789
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7"
+        }
+      ]
+    },
+    {
+      "measure_number": "18",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bo7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 78,
+          "pitch_concert_midi": 78,
+          "pitch_written_horn_midi": 87,
+          "beat_onset": 0.0,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 60.676643990929705
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 76,
+          "pitch_concert_midi": 76,
+          "pitch_written_horn_midi": 85,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 60.902312925170065
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 61.20925170068027
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 1.0,
+          "dur_beats": 0.4167,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 61.51256235827665
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 1.5,
+          "dur_beats": 0.3333,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 61.93632653061224
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 62.216417233560094
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 62.47328798185941
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.1667,
+          "dur_beats": 0.4167,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 62.53278911564626
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 62.878185941043085
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.75,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 63.000090702947844
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 63.21197278911565
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 63.341133786848076
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 63.60526077097506
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.25,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 63.76997732426304
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bo7",
+          "phrase_id": "15",
+          "onset_sec": 64.00725623582767
+        }
+      ]
+    },
+    {
+      "measure_number": "19",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb6/Bb"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.0,
+          "dur_beats": 0.75,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "15",
+          "onset_sec": 64.25251700680272
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.75,
+          "dur_beats": 0.5833,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 55,
+          "pitch_concert_midi": 55,
+          "pitch_written_horn_midi": 64,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.25242630385488
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.36417233560091
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.42875283446712
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.500589569161
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 1.9167,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.72843537414965
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 65.96136054421768
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.08689342403628
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.1536507936508
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.2378231292517
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.49904761904762
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.68843537414966
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.25,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 66.91047619047619
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 67.14489795918368
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb6/Bb",
+          "phrase_id": "16",
+          "onset_sec": 67.3
+        }
+      ]
+    },
+    {
+      "measure_number": "20",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Am7b5",
+        "D7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Am7b5",
+          "phrase_id": "16",
+          "onset_sec": 67.55510204081632
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "Am7b5"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Am7b5",
+          "phrase_id": "16",
+          "onset_sec": 67.70113378684808
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Am7b5"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.5,
+          "dur_beats": 0.3333,
+          "chord_active": "Am7b5",
+          "phrase_id": "16",
+          "onset_sec": 67.7427664399093
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.8333,
+          "dur_beats": 0.3333,
+          "chord_active": "Am7b5",
+          "phrase_id": "16",
+          "onset_sec": 68.00689342403628
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 1.1667,
+          "dur_beats": 0.5,
+          "chord_active": "Am7b5",
+          "phrase_id": "16",
+          "onset_sec": 68.33777777777777
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.9167,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 69.64390022675737
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 69.75419501133787
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 69.85650793650794
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 69.958820861678
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.06693877551021
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 3.25,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.18231292517007
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.26358276643991
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.5,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.39274376417234
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.49179138321996
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.75,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.60204081632654
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "17",
+          "onset_sec": 70.71326530612245
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        }
+      ]
+    },
+    {
+      "measure_number": "21",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G-7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 70.84897959183674
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 70.94566893424036
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.08571428571429
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.16224489795918
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.30544217687074
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.37578231292517
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.51795918367347
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.60975056689342
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 1.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.71950113378685
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 1.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.81079365079366
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.25,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 1.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.8746485260771
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 71.99587301587302
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 72.06571428571428
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 72.10761904761905
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 1.75,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 72.17632653061224
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 1.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "17",
+          "onset_sec": 72.29750566893424
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0833,
+          "dur_beats": 0.75,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "G-7",
+          "phrase_id": "18",
+          "onset_sec": 73.13777777777777
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "18",
+          "onset_sec": 73.2132426303855
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.25,
+          "dur_beats": 0.3333,
+          "chord_active": "G-7",
+          "phrase_id": "18",
+          "onset_sec": 73.37868480725623
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "18",
+          "onset_sec": 73.65224489795918
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "G-7",
+          "phrase_id": "18",
+          "onset_sec": 73.89750566893424
+        }
+      ]
+    },
+    {
+      "measure_number": "22",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Am7b5",
+        "D7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Am7b5",
+          "phrase_id": "18",
+          "onset_sec": 74.21315192743764
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Am7b5"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.25,
+          "dur_beats": 0.3333,
+          "chord_active": "Am7b5",
+          "phrase_id": "18",
+          "onset_sec": 74.2530612244898
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.5833,
+          "dur_beats": 1.0,
+          "chord_active": "Am7b5",
+          "phrase_id": "18",
+          "onset_sec": 74.54081632653062
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.75,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.09106575963719
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.19632653061224
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.33560090702947
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.42281179138322
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "D7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.51510204081633
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.57995464852608
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.25,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 76.75954648526077
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 77.03074829931973
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.5,
+          "dur_beats": 0.3333,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 77.16362811791383
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "D7",
+          "phrase_id": "19",
+          "onset_sec": 77.43775510204081
+        }
+      ]
+    },
+    {
+      "measure_number": "23",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G-7",
+        "Gb7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 0.0,
+          "dur_beats": 0.25,
+          "chord_active": "G-7",
+          "phrase_id": "19",
+          "onset_sec": 77.65510204081633
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.25,
+          "dur_beats": 0.25,
+          "chord_active": "G-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.5,
+          "dur_beats": 0.3333,
+          "chord_active": "G-7",
+          "phrase_id": "19",
+          "onset_sec": 77.90612244897959
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.8333,
+          "dur_beats": 1.4167,
+          "chord_active": "Gb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 2.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 79.45034013605442
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Gb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.5,
+          "dur_beats": 0.3333,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 79.54539682539682
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.25,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 79.82004535147392
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.3333,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 80.07038548752834
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 69,
+          "pitch_concert_midi": 69,
+          "pitch_written_horn_midi": 78,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 80.3308843537415
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.3333,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 80.48036281179138
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Gb7",
+          "phrase_id": "20",
+          "onset_sec": 80.75609977324262
+        }
+      ]
+    },
+    {
+      "measure_number": "24",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "F-7",
+        "Bb7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.5,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.5,
+          "dur_beats": 0.25,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 81.34748299319727
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.75,
+          "dur_beats": 0.3333,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 81.58621315192744
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 81.85469387755101
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 1.25,
+          "dur_beats": 0.1667,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 81.91274376417233
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 1.5,
+          "dur_beats": 0.3333,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 82.15655328798186
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.5,
+          "chord_active": "F-7",
+          "phrase_id": "20",
+          "onset_sec": 82.4938775510204
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7",
+          "phrase_id": "20",
+          "onset_sec": 82.90956916099773
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.3333,
+          "chord_active": "Bb7",
+          "phrase_id": "20",
+          "onset_sec": 83.03877551020408
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.0,
+          "dur_beats": 0.5,
+          "chord_active": "Bb7",
+          "phrase_id": "20",
+          "onset_sec": 83.39897959183673
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.5,
+          "dur_beats": 0.5,
+          "chord_active": "Bb7"
+        }
+      ]
+    },
+    {
+      "measure_number": "25",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Bb-7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 1.0,
+          "chord_active": "Bb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 1.0,
+          "dur_beats": 0.4167,
+          "chord_active": "Bb-7",
+          "phrase_id": "21",
+          "onset_sec": 85.08469387755102
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb-7",
+          "phrase_id": "21",
+          "onset_sec": 85.40918367346939
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.5833,
+          "chord_active": "Bb-7",
+          "phrase_id": "21",
+          "onset_sec": 85.539410430839
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 75,
+          "pitch_concert_midi": 75,
+          "pitch_written_horn_midi": 84,
+          "beat_onset": 2.25,
+          "dur_beats": 1.5,
+          "chord_active": "Bb-7",
+          "phrase_id": "21",
+          "onset_sec": 86.04589569160997
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "Bb-7",
+          "phrase_id": "21",
+          "onset_sec": 87.29977324263038
+        }
+      ]
+    },
+    {
+      "measure_number": "26",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Gm7b5",
+        "C79b"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Gm7b5",
+          "phrase_id": "21",
+          "onset_sec": 87.65204081632653
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Gm7b5"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 0.25,
+          "dur_beats": 0.3333,
+          "chord_active": "Gm7b5",
+          "phrase_id": "21",
+          "onset_sec": 87.76632653061225
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.25,
+          "chord_active": "Gm7b5",
+          "phrase_id": "21",
+          "onset_sec": 88.06836734693877
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 0.8333,
+          "dur_beats": 1.1667,
+          "chord_active": "Gm7b5",
+          "phrase_id": "21",
+          "onset_sec": 88.31709750566894
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0,
+          "dur_beats": 0.1667,
+          "chord_active": "C79b"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.30975056689343
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 2.25,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.38739229024944
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.46902494331066
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.51836734693877
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 72,
+          "pitch_concert_midi": 72,
+          "pitch_written_horn_midi": 81,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.56698412698412
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.6152380952381
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 2.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.65913832199547
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.71791383219954
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.78938775510204
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.85927437641723
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.0,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.89469387755102
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 89.97401360544218
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 90.02589569160997
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 3.25,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 90.06630385487529
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 55,
+          "pitch_concert_midi": 55,
+          "pitch_written_horn_midi": 64,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 90.12467120181405
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 53,
+          "pitch_concert_midi": 53,
+          "pitch_written_horn_midi": 62,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 90.17755102040816
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 52,
+          "pitch_concert_midi": 52,
+          "pitch_written_horn_midi": 61,
+          "beat_onset": 3.5,
+          "dur_beats": 0.25,
+          "chord_active": "C79b",
+          "phrase_id": "21",
+          "onset_sec": 90.25714285714285
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "C79b"
+        }
+      ]
+    },
+    {
+      "measure_number": "27",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "F-7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.5,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.5,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 91.36036281179139
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 70,
+          "pitch_concert_midi": 70,
+          "pitch_written_horn_midi": 79,
+          "beat_onset": 0.75,
+          "dur_beats": 0.25,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 91.46049886621316
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 1.0,
+          "dur_beats": 0.5,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 91.71083900226758
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.3333,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 92.1765306122449
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 1.9167,
+          "dur_beats": 1.5,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 92.5173469387755
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.5,
+          "dur_beats": 0.25,
+          "chord_active": "F-7",
+          "phrase_id": "22",
+          "onset_sec": 93.82167800453514
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.75,
+          "dur_beats": 0.25,
+          "chord_active": "F-7"
+        }
+      ]
+    },
+    {
+      "measure_number": "28",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Db7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 94.25705215419501
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Db7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 68,
+          "pitch_concert_midi": 68,
+          "pitch_written_horn_midi": 77,
+          "beat_onset": 0.25,
+          "dur_beats": 0.4167,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 94.3265306122449
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.25,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 94.7265306122449
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.25,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 94.95510204081633
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.1667,
+          "dur_beats": 0.25,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 95.19591836734693
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Db7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 1.5,
+          "dur_beats": 0.3333,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 95.50714285714285
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.25,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 95.81326530612245
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.0833,
+          "dur_beats": 0.1667,
+          "chord_active": "Db7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 2.25,
+          "dur_beats": 0.5,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 96.07755102040817
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 2.75,
+          "dur_beats": 0.25,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 96.5
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 96.73877551020408
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "Db7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 3.25,
+          "dur_beats": 0.6667,
+          "chord_active": "Db7",
+          "phrase_id": "22",
+          "onset_sec": 96.93775510204081
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Db7"
+        }
+      ]
+    },
+    {
+      "measure_number": "29",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb/Bb",
+        "G7/B"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 1.25,
+          "chord_active": "Eb/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 1.25,
+          "dur_beats": 0.1667,
+          "chord_active": "Eb/Bb",
+          "phrase_id": "23",
+          "onset_sec": 98.60281179138322
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 1.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb/Bb",
+          "phrase_id": "23",
+          "onset_sec": 98.7762358276644
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.5,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb/Bb",
+          "phrase_id": "23",
+          "onset_sec": 98.8691156462585
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb/Bb"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 1.75,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb/Bb",
+          "phrase_id": "23",
+          "onset_sec": 98.92643990929706
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.3333,
+          "chord_active": "Eb/Bb",
+          "phrase_id": "23",
+          "onset_sec": 99.01569160997732
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.1667,
+          "dur_beats": 1.25,
+          "chord_active": "G7/B",
+          "phrase_id": "23",
+          "onset_sec": 99.2826530612245
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "G7/B",
+          "phrase_id": "23",
+          "onset_sec": 100.33265306122449
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "G7/B",
+          "phrase_id": "23",
+          "onset_sec": 100.51192743764172
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.75,
+          "dur_beats": 0.0833,
+          "chord_active": "G7/B"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.1667,
+          "chord_active": "G7/B",
+          "phrase_id": "23",
+          "onset_sec": 100.69043083900226
+        }
+      ]
+    },
+    {
+      "measure_number": "30",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "C-7",
+        "F7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 0.1667,
+          "chord_active": "C-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 100.96036281179138
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 101.13015873015873
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 101.20498866213151
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 0.5,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 101.29478458049887
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "C-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.25,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 101.37959183673469
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.75,
+          "chord_active": "C-7",
+          "phrase_id": "23",
+          "onset_sec": 101.59600907029478
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.6667,
+          "dur_beats": 0.6667,
+          "chord_active": "F7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 74,
+          "pitch_concert_midi": 74,
+          "pitch_written_horn_midi": 83,
+          "beat_onset": 2.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 102.85569160997733
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 73,
+          "pitch_concert_midi": 73,
+          "pitch_written_horn_midi": 82,
+          "beat_onset": 2.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 102.94204081632653
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 2.5,
+          "dur_beats": 0.0833,
+          "chord_active": "F7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 71,
+          "pitch_concert_midi": 71,
+          "pitch_written_horn_midi": 80,
+          "beat_onset": 2.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.05378684807256
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 2.75,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.17351473922902
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 2.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.28235827664399
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 2.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.38757369614513
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.0,
+          "dur_beats": 0.1667,
+          "chord_active": "F7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.4902947845805
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 66,
+          "pitch_concert_midi": 66,
+          "pitch_written_horn_midi": 75,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.1667,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.60802721088436
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 3.5,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.72126984126984
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.80009070294784
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 103.90884353741497
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 104.04702947845804
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 104.1492970521542
+        }
+      ]
+    },
+    {
+      "measure_number": "31",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "F-7",
+        "Bb7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 0.0,
+          "dur_beats": 0.0833,
+          "chord_active": "F7",
+          "phrase_id": "24",
+          "onset_sec": 104.26267573696146
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.3243537414966
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 58,
+          "pitch_concert_midi": 58,
+          "pitch_written_horn_midi": 67,
+          "beat_onset": 0.25,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.4237641723356
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 57,
+          "pitch_concert_midi": 57,
+          "pitch_written_horn_midi": 66,
+          "beat_onset": 0.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.48154195011338
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.4167,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 0.5,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.58380952380952
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 0.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.69356009070295
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 67,
+          "pitch_concert_midi": 67,
+          "pitch_written_horn_midi": 76,
+          "beat_onset": 0.75,
+          "dur_beats": 0.1667,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.79383219954649
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.9167,
+          "dur_beats": 0.1667,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 104.93979591836735
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.0833,
+          "dur_beats": 0.5,
+          "chord_active": "F-7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 1.5833,
+          "dur_beats": 0.1667,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 105.5875283446712
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 1.75,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 105.77560090702949
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 64,
+          "pitch_concert_midi": 64,
+          "pitch_written_horn_midi": 73,
+          "beat_onset": 1.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 105.83396825396825
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 1.9167,
+          "dur_beats": 0.25,
+          "chord_active": "F-7",
+          "phrase_id": "24",
+          "onset_sec": 105.89897959183673
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 2.1667,
+          "dur_beats": 1.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 106.14285714285714
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.25,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.25,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 107.09489795918367
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 107.31428571428572
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 107.43061224489796
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 107.58061224489796
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "Bb7"
+        }
+      ]
+    },
+    {
+      "measure_number": "32",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "Eb69",
+        "G7"
+      ],
+      "events": [
+        {
+          "is_rest": false,
+          "midi_raw": 65,
+          "pitch_concert_midi": 65,
+          "pitch_written_horn_midi": 74,
+          "beat_onset": 0.0,
+          "dur_beats": 0.1667,
+          "chord_active": "Bb7",
+          "phrase_id": "24",
+          "onset_sec": 107.63571428571429
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.1667,
+          "dur_beats": 0.0833,
+          "chord_active": "Eb69"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 63,
+          "pitch_concert_midi": 63,
+          "pitch_written_horn_midi": 72,
+          "beat_onset": 0.25,
+          "dur_beats": 0.8333,
+          "chord_active": "Eb69",
+          "phrase_id": "24",
+          "onset_sec": 107.8
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 1.0833,
+          "dur_beats": 2.0,
+          "chord_active": "G7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 61,
+          "pitch_concert_midi": 61,
+          "pitch_written_horn_midi": 70,
+          "beat_onset": 3.0833,
+          "dur_beats": 0.0833,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.28027210884353
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 62,
+          "pitch_concert_midi": 62,
+          "pitch_written_horn_midi": 71,
+          "beat_onset": 3.1667,
+          "dur_beats": 0.1667,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.36009070294784
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.3333,
+          "dur_beats": 0.0833,
+          "chord_active": "G7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.4167,
+          "dur_beats": 0.1667,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.54077097505669
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.5833,
+          "dur_beats": 0.0833,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.72072562358277
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 60,
+          "pitch_concert_midi": 60,
+          "pitch_written_horn_midi": 69,
+          "beat_onset": 3.6667,
+          "dur_beats": 0.0833,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.80925170068028
+        },
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 3.75,
+          "dur_beats": 0.0833,
+          "chord_active": "G7"
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 59,
+          "pitch_concert_midi": 59,
+          "pitch_written_horn_midi": 68,
+          "beat_onset": 3.8333,
+          "dur_beats": 0.0833,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.87746031746032
+        },
+        {
+          "is_rest": false,
+          "midi_raw": 56,
+          "pitch_concert_midi": 56,
+          "pitch_written_horn_midi": 65,
+          "beat_onset": 3.9167,
+          "dur_beats": 0.0833,
+          "chord_active": "G7",
+          "phrase_id": "25",
+          "onset_sec": 110.97614512471655
+        }
+      ]
+    },
+    {
+      "measure_number": "33",
+      "status": "VERIFIED",
+      "certainty": 1.0,
+      "chords": [
+        "G7"
+      ],
+      "events": [
+        {
+          "is_rest": true,
+          "midi_raw": null,
+          "pitch_concert_midi": null,
+          "pitch_written_horn_midi": null,
+          "beat_onset": 0.0,
+          "dur_beats": 4.0,
+          "chord_active": "G7"
+        }
+      ]
+    }
+  ]
+}

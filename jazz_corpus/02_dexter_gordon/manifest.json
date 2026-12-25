@@ -1,0 +1,233 @@
+[
+  {
+    "solo_id": "go_book_dexter_cheesecake",
+    "tune_title": "Cheese Cake (GO! Book Full)",
+    "canonical_tune_group": "cheesecakegobookfull",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 291,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 1328,
+    "verified_rests": 238,
+    "harmonic_concordance_score": 0.9008
+  },
+  {
+    "solo_id": "go_book_dexter_iguessillhangmytearsouttodry",
+    "tune_title": "I Guess I'll Hang My Tears Out To Dry",
+    "canonical_tune_group": "iguessillhangmytearsouttodry",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 69,
+    "skipped_uncertain_measures": 1,
+    "verified_notes": 559,
+    "verified_rests": 52,
+    "harmonic_concordance_score": 0.8889
+  },
+  {
+    "solo_id": "go_book_dexter_loveforsale",
+    "tune_title": "Love For Sale (GO! Book Full)",
+    "canonical_tune_group": "loveforsalegobookfull",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 271,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 1159,
+    "verified_rests": 214,
+    "harmonic_concordance_score": 0.892
+  },
+  {
+    "solo_id": "go_book_dexter_secondbalconyjump",
+    "tune_title": "Second Balcony Jump",
+    "canonical_tune_group": "secondbalconyjump",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 228,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 1279,
+    "verified_rests": 176,
+    "harmonic_concordance_score": 0.9444
+  },
+  {
+    "solo_id": "go_book_dexter_threeoclockinthemorning",
+    "tune_title": "Three O'Clock In The Morning",
+    "canonical_tune_group": "threeoclockinthemorning",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 162,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 841,
+    "verified_rests": 136,
+    "harmonic_concordance_score": 0.8836
+  },
+  {
+    "solo_id": "go_book_dexter_whereareyou",
+    "tune_title": "Where Are You?",
+    "canonical_tune_group": "whereareyou",
+    "source_file": "Dexter-Gordon-GO-Full-Transcriptions.pdf",
+    "verified_measures": 75,
+    "skipped_uncertain_measures": 3,
+    "verified_notes": 615,
+    "verified_rests": 48,
+    "harmonic_concordance_score": 0.8784
+  },
+  {
+    "solo_id": "pdf_672d818ec0ebf_Dexter_Gordon-I_Want_More_solo",
+    "tune_title": "iwantmore",
+    "canonical_tune_group": "iwantmore",
+    "source_file": "672d818ec0ebf_Dexter_Gordon-I_Want_More_solo.pdf",
+    "verified_measures": 105,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 630,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 0.9762
+  },
+  {
+    "solo_id": "pdf_672ebbd461c10_Dexter_Gordon-The_Jumping_Blues_solo",
+    "tune_title": "thejumpingblues",
+    "canonical_tune_group": "thejumpingblues",
+    "source_file": "672ebbd461c10_Dexter_Gordon-The_Jumping_Blues_solo.pdf",
+    "verified_measures": 100,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 600,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 0.985
+  },
+  {
+    "solo_id": "pdf_Cheese-Cake-Alto-Saxophone",
+    "tune_title": "cheesecake",
+    "canonical_tune_group": "cheesecake",
+    "source_file": "Cheese-Cake-Alto-Saxophone.pdf",
+    "verified_measures": 54,
+    "skipped_uncertain_measures": 10,
+    "verified_notes": 161,
+    "verified_rests": 1,
+    "harmonic_concordance_score": 1.0
+  },
+  {
+    "solo_id": "pdf_Dexter-Gordon-Blue-Bossa-solo-jazz-sheet-music-transcripton",
+    "tune_title": "bluebossa",
+    "canonical_tune_group": "bluossa",
+    "source_file": "Dexter-Gordon-Blue-Bossa-solo-jazz-sheet-music-transcripton.pdf",
+    "verified_measures": 58,
+    "skipped_uncertain_measures": 6,
+    "verified_notes": 173,
+    "verified_rests": 1,
+    "harmonic_concordance_score": 1.0
+  },
+  {
+    "solo_id": "pdf_Dexter-Gordons-Solo-On-Blue-Bossa-1",
+    "tune_title": "bluebossa",
+    "canonical_tune_group": "bluossa",
+    "source_file": "Dexter-Gordons-Solo-On-Blue-Bossa-1.pdf",
+    "verified_measures": 64,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 192,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 1.0
+  },
+  {
+    "solo_id": "pdf_Dexter_Gordon_Driftin_MFM",
+    "tune_title": "driftin",
+    "canonical_tune_group": "driftin",
+    "source_file": "Dexter_Gordon_Driftin_MFM.pdf",
+    "verified_measures": 44,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 262,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 0.9773
+  },
+  {
+    "solo_id": "pdf_Dexter_Gordon_Watermelon_Man_Squarespace",
+    "tune_title": "watermelonman",
+    "canonical_tune_group": "watermelonman",
+    "source_file": "Dexter_Gordon_Watermelon_Man_Squarespace.pdf",
+    "verified_measures": 36,
+    "skipped_uncertain_measures": 28,
+    "verified_notes": 72,
+    "verified_rests": 36,
+    "harmonic_concordance_score": 1.0
+  },
+  {
+    "solo_id": "pdf_Dexter_Gordon_You_Stepped_Out_Of_A_Dream_TimLin",
+    "tune_title": "yousteppedoutofadream",
+    "canonical_tune_group": "yousteppedoutofadream",
+    "source_file": "Dexter_Gordon_You_Stepped_Out_Of_A_Dream_TimLin.pdf",
+    "verified_measures": 61,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 366,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 0.9918
+  },
+  {
+    "solo_id": "pdf_Handout-Cheesecakeconcert-copy",
+    "tune_title": "cheesecake",
+    "canonical_tune_group": "cheesecake",
+    "source_file": "Handout-Cheesecakeconcert-copy.pdf",
+    "verified_measures": 59,
+    "skipped_uncertain_measures": 5,
+    "verified_notes": 353,
+    "verified_rests": 0,
+    "harmonic_concordance_score": 0.9573
+  },
+  {
+    "solo_id": "weimar_121_cheese_cake",
+    "tune_title": "weimar_121_cheese_cake",
+    "canonical_tune_group": "cheesecake",
+    "source_file": "weimar_121_cheese_cake.musicxml",
+    "verified_measures": 116,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 583,
+    "verified_rests": 389,
+    "harmonic_concordance_score": 0.92
+  },
+  {
+    "solo_id": "weimar_122_dextivity",
+    "tune_title": "weimar_122_dextivity",
+    "canonical_tune_group": "dextivity",
+    "source_file": "weimar_122_dextivity.musicxml",
+    "verified_measures": 33,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 348,
+    "verified_rests": 153,
+    "harmonic_concordance_score": 0.92
+  },
+  {
+    "solo_id": "weimar_123_montmartre",
+    "tune_title": "weimar_123_montmartre",
+    "canonical_tune_group": "montmartre",
+    "source_file": "weimar_123_montmartre.musicxml",
+    "verified_measures": 132,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 678,
+    "verified_rests": 469,
+    "harmonic_concordance_score": 0.92
+  },
+  {
+    "solo_id": "weimar_124_society_red",
+    "tune_title": "weimar_124_society_red",
+    "canonical_tune_group": "societyred",
+    "source_file": "weimar_124_society_red.musicxml",
+    "verified_measures": 117,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 1028,
+    "verified_rests": 507,
+    "harmonic_concordance_score": 0.92
+  },
+  {
+    "solo_id": "weimar_125_stanley_the_steamer",
+    "tune_title": "weimar_125_stanley_the_steamer",
+    "canonical_tune_group": "stanleythesteamer",
+    "source_file": "weimar_125_stanley_the_steamer.musicxml",
+    "verified_measures": 146,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 771,
+    "verified_rests": 558,
+    "harmonic_concordance_score": 0.92
+  },
+  {
+    "solo_id": "weimar_126_the_rainbow_people",
+    "tune_title": "weimar_126_the_rainbow_people",
+    "canonical_tune_group": "therainbowpeople",
+    "source_file": "weimar_126_the_rainbow_people.musicxml",
+    "verified_measures": 99,
+    "skipped_uncertain_measures": 0,
+    "verified_notes": 710,
+    "verified_rests": 348,
+    "harmonic_concordance_score": 0.92
+  }
+]
